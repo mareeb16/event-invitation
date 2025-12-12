@@ -1,0 +1,33 @@
+ body{
+    margin:0;
+    font-family: monospace;
+    background: linear-gradient(#f472b6, #ec4899);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:25px;
+}
+
+.container{
+    padding:40px;
+}
+
+.event-card{
+    background-color:rgba(255,255,255,0.2);
+    width:300px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:12px;
+    border: 2px solid white;
+}
+
+footer{
+    background-color:rgba(0,0,0,0.2);
+    color:white;
+    text-align:center;
+    padding:10px;
+    margin-top:40px;
+    font-size:14px;
+}
